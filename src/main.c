@@ -123,7 +123,7 @@ int main(void) {
 
     if (NULL == daemon) {
         installer_log("[WKALI] Failed to start HTTP daemon!\n");
-        installer_notify("WebKit Autoloader Installer: Error\nHTTP server failed to start");
+        installer_notify("WebKit Autoloader 安装器：错误\nHTTP 服务启动失败");
         return 1;
     }
 
@@ -173,7 +173,7 @@ int main(void) {
     }
 
     if (atomic_load(&install_completed)) {
-        installer_notify("WebKit Autoloader v%s cached successfully!", WKAL_FULL_VERSION);
+        installer_notify("WebKit Autoloader v%s 缓存成功！", WKAL_FULL_VERSION);
     }
     installer_log_wakeup();
 
